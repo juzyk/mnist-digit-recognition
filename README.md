@@ -1,7 +1,7 @@
 # Handwritten Digit Recognition (MNIST)
 
 Machine learning assignment: classify handwritten digits (0–9).
-I trained several classical ML models and a CNN on **MNIST**, then tested them on **101 digits that I wrote myself**.
+I trained several classical ML models and a CNN on **MNIST**, then tested them on **100 digits that I wrote myself**.
 
 ![My handwritten digits](images/handwritten_samples.png)
 
@@ -66,7 +66,7 @@ mnist-digit-recognition/
 ├── notebooks/
 │   └── mnist_digit_recognition.ipynb   # all code and results
 ├── data/
-│   ├── handwritten_digits/             # my 101 handwritten digits, one folder per class
+│   ├── handwritten_digits/             # my 100 handwritten digits, one folder per class
 │   └── mnist_png/                      # MNIST (not included, download it)
 ├── images/                             # pictures for this README
 ├── requirements.txt
