@@ -19,7 +19,7 @@ I trained several classical ML models and a CNN on **MNIST**, then tested them o
 
 ![Model comparison](images/model_comparison.png)
 
-### My own handwritten digits (101 images)
+### My own handwritten digits (100 images)
 
 | Model | Accuracy | Precision | Recall | F1-score |
 |---|---|---|---|---|
